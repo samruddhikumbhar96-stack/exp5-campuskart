@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CAMPUSKART</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+    
+<nav class="bg-slate-900 text-white px-6 py-4">
+    <div class="container mx-auto flex justify-between items-center">
+
+        <h1 class="text-2xl font-bold">
+            Campus<span class="text-amber-400">Kart</span>
+        </h1>
+
+        <div class="flex items-center gap-6">
+            <a href="#products" class="hover:text-amber-400">Shop</a>
+            <a href="#products" class="hover:text-amber-400">
+                Cart (0)
+            </a>
+        </div>
+
+    </div>
+</nav>
+
+
+<section id="home" class="bg-indigo-600 text-white px-8 py-12 md:py-16">
+
+    <div class="container mx-auto flex flex-col md:flex-row items-center justify-between gap-10">
+
+        <div class="text-center md:text-left">
+
+            <h2 class="text-4xl md:text-5xl font-bold">
+                College Sale
+            </h2>
+
+            <p class="mt-4 text-indigo-100">
+                Up to 50% off on bags, books and more
+            </p>
+
+            <a href="#products"
+               class="inline-block mt-5 bg-amber-400 text-black px-6 py-3 rounded-lg font-bold hover:bg-amber-300">
+                Shop Now
+            </a>
+
+        </div>
+
+        <div class="bg-amber-400 text-indigo-950 rounded-xl w-64 h-48 flex items-center justify-center shadow-xl">
+
+            <h3 class="text-3xl font-bold">
+                50% OFF
+            </h3>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="container mx-auto px-4 py-6">
+
+    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+
+        <div class="bg-white p-5 rounded-lg shadow text-center">
+            <h3 class="text-xl font-bold text-indigo-700">
+                Free
+            </h3>
+            <p class="text-gray-600">Delivery</p>
+        </div>
+
+        <div class="bg-white p-5 rounded-lg shadow text-center">
+            <h3 class="text-xl font-bold text-indigo-700">
+                7-Day
+            </h3>
+            <p class="text-gray-600">Returns</p>
+        </div>
+
+        <div class="bg-white p-5 rounded-lg shadow text-center">
+            <h3 class="text-xl font-bold text-indigo-700">
+                COD
+            </h3>
+            <p class="text-gray-600">Available</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="products" class="container mx-auto px-4 py-10">
+
+    <h2 class="text-3xl font-bold text-center text-indigo-800 mb-8">
+        Our Products
+    </h2>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+        <!-- Product 1 -->
+        <div class="bg-white p-4 rounded-xl shadow hover:shadow-lg">
+            <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500"
+                 class="w-full h-40 object-cover rounded-lg">
+            <h3 class="font-bold mt-3">Backpack</h3>
+            <p class="text-gray-700">Rs. 799
+                <span class="line-through text-gray-400">Rs. 1099</span>
+            </p>
+            <button class="w-full bg-indigo-600 text-white py-2 rounded-lg mt-3 hover:bg-indigo-800">
+                Add to Cart
+            </button>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="bg-white p-4 rounded-xl shadow hover:shadow-lg">
+            <img src="https://images.unsplash.com/photo-1531346878377-a5be20888e57?w=500"
+                 class="w-full h-40 object-cover rounded-lg">
+            <h3 class="font-bold mt-3">Notebook Set</h3>
+            <p class="text-gray-700">Rs. 199
+                <span class="line-through text-gray-400">Rs. 299</span>
+            </p>
+            <button class="w-full bg-indigo-600 text-white py-2 rounded-lg mt-3 hover:bg-indigo-800">
+                Add to Cart
+            </button>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="bg-white p-4 rounded-xl shadow hover:shadow-lg">
+            <img src="https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=500"
+                 class="w-full h-40 object-cover rounded-lg">
+            <h3 class="font-bold mt-3">Water Bottle</h3>
+            <p class="text-gray-700">Rs. 349
+                <span class="line-through text-gray-400">Rs. 499</span>
+            </p>
+            <button class="w-full bg-indigo-600 text-white py-2 rounded-lg mt-3 hover:bg-indigo-800">
+                Add to Cart
+            </button>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="bg-white p-4 rounded-xl shadow hover:shadow-lg">
+            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500"
+                 class="w-full h-40 object-cover rounded-lg">
+            <h3 class="font-bold mt-3">Earphones</h3>
+            <p class="text-gray-700">Rs. 599
+                <span class="line-through text-gray-400">Rs. 899</span>
+            </p>
+            <button class="w-full bg-indigo-600 text-white py-2 rounded-lg mt-3 hover:bg-indigo-800">
+                Add to Cart
+            </button>
+        </div>
+
+        <!-- Product 5 -->
+        <div class="bg-white p-4 rounded-xl shadow hover:shadow-lg">
+            <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?w=500"
+                 class="w-full h-40 object-cover rounded-lg">
+            <h3 class="font-bold mt-3">Pen Set</h3>
+            <p class="text-gray-700">Rs. 149
+                <span class="line-through text-gray-400">Rs. 199</span>
+            </p>
+            <button class="w-full bg-indigo-600 text-white py-2 rounded-lg mt-3 hover:bg-indigo-800">
+                Add to Cart
+            </button>
+        </div>
+
+        <!-- Product 6 -->
+        <div class="bg-white p-4 rounded-xl shadow hover:shadow-lg">
+            <img src="https://images.unsplash.com/photo-1587145820266-a5951ee6f620?w=500"
+                 class="w-full h-40 object-cover rounded-lg">
+            <h3 class="font-bold mt-3">Calculator</h3>
+            <p class="text-gray-700">Rs. 399
+                <span class="line-through text-gray-400">Rs. 549</span>
+            </p>
+            <button class="w-full bg-indigo-600 text-white py-2 rounded-lg mt-3 hover:bg-indigo-800">
+                Add to Cart
+            </button>
+        </div>
+
+        <!-- Product 7 -->
+        <div class="bg-white p-4 rounded-xl shadow hover:shadow-lg">
+            <img src="https://images.unsplash.com/photo-1494390248081-4e521a5940db?w=500"
+                 class="w-full h-40 object-cover rounded-lg">
+            <h3 class="font-bold mt-3">Lunch Box</h3>
+            <p class="text-gray-700">Rs. 299
+                <span class="line-through text-gray-400">Rs. 399</span>
+            </p>
+            <button class="w-full bg-indigo-600 text-white py-2 rounded-lg mt-3 hover:bg-indigo-800">
+                Add to Cart
+            </button>
+        </div>
+
+        <!-- Product 8 -->
+        <div class="bg-white p-4 rounded-xl shadow hover:shadow-lg">
+            <img src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=500"
+                 class="w-full h-40 object-cover rounded-lg">
+            <h3 class="font-bold mt-3">Study Lamp</h3>
+            <p class="text-gray-700">Rs. 499
+                <span class="line-through text-gray-400">Rs. 699</span>
+            </p>
+            <button class="w-full bg-indigo-600 text-white py-2 rounded-lg mt-3 hover:bg-indigo-800">
+                Add to Cart
+            </button>
+        </div>
+
+    </div>
+
+</section>
+
+<footer id="footer" class="bg-slate-900 text-white text-center py-6 mt-10">
+
+    <p class="text-sm">
+        © 2026 CampusKart. All rights reserved.
+    </p>
+
+    <div class="flex justify-center gap-6 mt-3 text-sm">
+
+        <a href="#home" class="hover:text-amber-400">
+            About
+        </a>
+
+        <a href="#home" class="hover:text-amber-400">
+            Contact
+        </a>
+
+    </div>
+
+</footer>
+
+    
+</body>
+</html>
